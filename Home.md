@@ -9,3 +9,6 @@
 
 ### linux
 [[相关文档|Linux文档]]
+
+### idea
+[[idan相关配置|idan相关配置]]
